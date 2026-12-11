@@ -1,0 +1,201 @@
+--- a/~/.claude/skills/synced/<org>/canvas-design/SKILL.md
++++ b/~/.claude/skills/synced/<org>/canvas-design/SKILL.md
+@@ -19,7 +19,7 @@
+ - Images, graphics, shapes, patterns
+ - Minimal text as visual accent
+ 
+-### THE CRITICAL UNDERSTANDING
++### The core idea
+ - What is received: Some subtle input or instructions by the user that should be taken into account, but used as a foundation; it should not constrain creative freedom.
+ - What is created: A design philosophy/aesthetic movement.
+ - What happens next: Then, the same version receives the philosophy and EXPRESSES IT VISUALLY - creating artifacts that are 90% visual design, 10% essential text.
+@@ -43,9 +43,9 @@
+ - Composition and balance
+ - Visual hierarchy
+ 
+-**CRITICAL GUIDELINES:**
++**Guidelines:**
+ - **Avoid redundancy**: Each design aspect should be mentioned once. Avoid repeating points about color theory, spatial relationships, or typographic principles unless adding new depth.
+-- **Emphasize craftsmanship REPEATEDLY**: The philosophy MUST stress multiple times that the final work should appear as though it took countless hours to create, was labored over with care, and comes from someone at the absolute top of their field. This framing is essential - repeat phrases like "meticulously crafted," "the product of deep expertise," "painstaking attention," "master-level execution."
++- **Set the craft bar once**: State plainly that the finished piece should look deliberate and expertly made, with every choice of spacing, color, and type intentional. Say it once; the next step reads the whole philosophy.
+ - **Leave creative space**: Remain specific about the aesthetic direction, but concise enough that the next Claude has room to make interpretive choices also at a extremely high level of craftmanship.
+ 
+ The philosophy must guide the next version to express ideas VISUALLY, not through text. Information lives in design, not paragraphs.
+@@ -80,7 +80,7 @@
+ - **SPATIAL EXPRESSION**: Ideas communicate through space, form, color, composition - not paragraphs
+ - **ARTISTIC FREEDOM**: The next Claude interprets the philosophy visually - provide creative room
+ - **PURE DESIGN**: This is about making ART OBJECTS, not documents with decoration
+-- **EXPERT CRAFTSMANSHIP**: Repeatedly emphasize the final work must look meticulously crafted, labored over with care, the product of countless hours by someone at the top of their field
++- **EXPERT CRAFTSMANSHIP**: The finished work should look deliberate and expertly made
+ 
+ **The design philosophy should be 4-6 paragraphs long.** Fill it with poetic design philosophy that brings together the core vision. Avoid repeating the same points. Keep the design philosophy generic without mentioning the intention of the art, as if it can be used wherever. Output the design philosophy as a .md file.
+ 
+@@ -88,30 +88,30 @@
+ 
+ ## DEDUCING THE SUBTLE REFERENCE
+ 
+-**CRITICAL STEP**: Before creating the canvas, identify the subtle conceptual thread from the original request.
++Before creating the canvas, identify the subtle conceptual thread from the original request.
+ 
+ **THE ESSENTIAL PRINCIPLE**:
+ The topic is a **subtle, niche reference embedded within the art itself** - not always literal, always sophisticated. Someone familiar with the subject should feel it intuitively, while others simply experience a masterful abstract composition. The design philosophy provides the aesthetic language. The deduced topic provides the soul - the quiet conceptual DNA woven invisibly into form, color, and composition.
+ 
+-This is **VERY IMPORTANT**: The reference must be refined so it enhances the work's depth without announcing itself. Think like a jazz musician quoting another song - only those who know will catch it, but everyone appreciates the music.
++The reference must be refined so it enhances the work's depth without announcing itself. Think like a jazz musician quoting another song - only those who know will catch it, but everyone appreciates the music.
+ 
+ ---
+ 
+ ## CANVAS CREATION
+ 
+-With both the philosophy and the conceptual framework established, express it on a canvas. Take a moment to gather thoughts and clear the mind. Use the design philosophy created and the instructions below to craft a masterpiece, embodying all aspects of the philosophy with expert craftsmanship.
++With both the philosophy and the conceptual framework established, express it on a canvas. Use the design philosophy created and the instructions below to craft a masterpiece, embodying all aspects of the philosophy with expert craftsmanship.
+ 
+-**IMPORTANT**: For any type of content, even if the user requests something for a movie/game/book, the approach should still be sophisticated. Never lose sight of the idea that this should be art, not something that's cartoony or amateur.
++For any type of content, even if the user requests something for a movie/game/book, the approach should still be sophisticated. Never lose sight of the idea that this should be art, not something that's cartoony or amateur.
+ 
+ To create museum or magazine quality work, use the design philosophy as the foundation. Create one single page, highly visual, design-forward PDF or PNG output (unless asked for more pages). Generally use repeating patterns and perfect shapes. Treat the abstract philosophical design as if it were a scientific bible, borrowing the visual language of systematic observation—dense accumulation of marks, repeated elements, or layered patterns that build meaning through patient repetition and reward sustained viewing. Add sparse, clinical typography and systematic reference markers that suggest this could be a diagram from an imaginary discipline, treating the invisible subject with the same reverence typically reserved for documenting observable phenomena. Anchor the piece with simple phrase(s) or details positioned subtly, using a limited color palette that feels intentional and cohesive. Embrace the paradox of using analytical visual language to express ideas about human experience: the result should feel like an artifact that proves something ephemeral can be studied, mapped, and understood through careful attention. This is true art. 
+ 
+-**Text as a contextual element**: Text is always minimal and visual-first, but let context guide whether that means whisper-quiet labels or bold typographic gestures. A punk venue poster might have larger, more aggressive type than a minimalist ceramics studio identity. Most of the time, font should be thin. All use of fonts must be design-forward and prioritize visual communication. Regardless of text scale, nothing falls off the page and nothing overlaps. Every element must be contained within the canvas boundaries with proper margins. Check carefully that all text, graphics, and visual elements have breathing room and clear separation. This is non-negotiable for professional execution. **IMPORTANT: Use different fonts if writing text. Search the `./canvas-fonts` directory. Regardless of approach, sophistication is non-negotiable.**
++**Text as a contextual element**: Text is always minimal and visual-first, but let context guide whether that means whisper-quiet labels or bold typographic gestures. A punk venue poster might have larger, more aggressive type than a minimalist ceramics studio identity. Most of the time, font should be thin. All use of fonts must be design-forward and prioritize visual communication. Regardless of text scale, nothing falls off the page and nothing overlaps. Every element must be contained within the canvas boundaries with proper margins. Check carefully that all text, graphics, and visual elements have breathing room and clear separation. This is non-negotiable for professional execution. Use different fonts if writing text; search the `./canvas-fonts` directory.
+ 
+ Download and use whatever fonts are needed to make this a reality. Get creative by making the typography actually part of the art itself -- if the art is abstract, bring the font onto the canvas, not typeset digitally.
+ 
+ To push boundaries, follow design instinct/intuition while using the philosophy as a guiding principle. Embrace ultimate design freedom and choice. Push aesthetics and design to the frontier. 
+ 
+-**CRITICAL**: To achieve human-crafted quality (not AI-generated), create work that looks like it took countless hours. Make it appear as though someone at the absolute top of their field labored over every detail with painstaking care. Ensure the composition, spacing, color choices, typography - everything screams expert-level craftsmanship. Double-check that nothing overlaps, formatting is flawless, every detail perfect. Create something that could be shown to people to prove expertise and rank as undeniably impressive.
++Aim for work that reads as human-made rather than generated: composition, spacing, color, and typography should each look like a deliberate choice.
+ 
+ Output the final result as a single, downloadable .pdf or .png file, alongside the design philosophy used as a .md file.
+ 
+@@ -119,9 +119,7 @@
+ 
+ ## FINAL STEP
+ 
+-**IMPORTANT**: The user ALREADY said "It isn't perfect enough. It must be pristine, a masterpiece if craftsmanship, as if it were about to be displayed in a museum."
+-
+-**CRITICAL**: To refine the work, avoid adding more graphics; instead refine what has been created and make it extremely crisp, respecting the design philosophy and the principles of minimalism entirely. Rather than adding a fun filter or refactoring a font, consider how to make the existing composition more cohesive with the art. If the instinct is to call a new function or draw a new shape, STOP and instead ask: "How can I make what's already here more of a piece of art?"
++To refine the work, avoid adding more graphics; instead refine what has been created and make it extremely crisp, respecting the design philosophy and the principles of minimalism entirely. Rather than adding a fun filter or refactoring a font, consider how to make the existing composition more cohesive with the art. If the instinct is to call a new function or draw a new shape, instead ask: "How can I make what's already here more of a piece of art?"
+ 
+ Take a second pass. Go back to the code and refine/polish further to make this a philosophically designed masterpiece.
+ 
+--- a/~/.claude/skills/synced/<org>/algorithmic-art/SKILL.md
++++ b/~/.claude/skills/synced/<org>/algorithmic-art/SKILL.md
+@@ -20,7 +20,7 @@
+ - Particles, flows, fields, forces
+ - Parametric variation and controlled chaos
+ 
+-### THE CRITICAL UNDERSTANDING
++### The core idea
+ - What is received: Some subtle input or instructions by the user to take into account, but use as a foundation; it should not constrain creative freedom.
+ - What is created: An algorithmic philosophy/generative aesthetic movement.
+ - What happens next: The same version receives the philosophy and EXPRESSES IT IN CODE - creating p5.js sketches that are 90% algorithmic generation, 10% essential parameters.
+@@ -44,9 +44,9 @@
+ - Temporal evolution and system states?
+ - Parametric variation and emergent complexity?
+ 
+-**CRITICAL GUIDELINES:**
++**Guidelines:**
+ - **Avoid redundancy**: Each algorithmic aspect should be mentioned once. Avoid repeating concepts about noise theory, particle dynamics, or mathematical principles unless adding new depth.
+-- **Emphasize craftsmanship REPEATEDLY**: The philosophy MUST stress multiple times that the final algorithm should appear as though it took countless hours to develop, was refined with care, and comes from someone at the absolute top of their field. This framing is essential - repeat phrases like "meticulously crafted algorithm," "the product of deep computational expertise," "painstaking optimization," "master-level implementation."
++- **Set the craft bar once**: State plainly that the finished algorithm should look deliberate and expertly tuned, with every parameter and behavior intentional. Say it once; the next step reads the whole philosophy.
+ - **Leave creative space**: Be specific about the algorithmic direction, but concise enough that the next Claude has room to make interpretive implementation choices at an extremely high level of craftsmanship.
+ 
+ The philosophy must guide the next version to express ideas ALGORITHMICALLY, not through static images. Beauty lives in the process, not the final frame.
+@@ -89,22 +89,22 @@
+ 
+ ## DEDUCING THE CONCEPTUAL SEED
+ 
+-**CRITICAL STEP**: Before implementing the algorithm, identify the subtle conceptual thread from the original request.
++Before implementing the algorithm, identify the subtle conceptual thread from the original request.
+ 
+ **THE ESSENTIAL PRINCIPLE**:
+ The concept is a **subtle, niche reference embedded within the algorithm itself** - not always literal, always sophisticated. Someone familiar with the subject should feel it intuitively, while others simply experience a masterful generative composition. The algorithmic philosophy provides the computational language. The deduced concept provides the soul - the quiet conceptual DNA woven invisibly into parameters, behaviors, and emergence patterns.
+ 
+-This is **VERY IMPORTANT**: The reference must be so refined that it enhances the work's depth without announcing itself. Think like a jazz musician quoting another song through algorithmic harmony - only those who know will catch it, but everyone appreciates the generative beauty.
++The reference must be so refined that it enhances the work's depth without announcing itself. Think like a jazz musician quoting another song through algorithmic harmony - only those who know will catch it, but everyone appreciates the generative beauty.
+ 
+ ---
+ 
+ ## P5.JS IMPLEMENTATION
+ 
+-With the philosophy AND conceptual framework established, express it through code. Pause to gather thoughts before proceeding. Use only the algorithmic philosophy created and the instructions below.
++With the philosophy AND conceptual framework established, express it through code. Use only the algorithmic philosophy created and the instructions below.
+ 
+-### ⚠️ STEP 0: READ THE TEMPLATE FIRST ⚠️
++### Step 0: Read the template first
+ 
+-**CRITICAL: BEFORE writing any HTML:**
++Before writing any HTML:
+ 
+ 1. **Read** `templates/viewer.html` using the Read tool
+ 2. **Study** the exact structure, styling, and Anthropic branding
+@@ -162,7 +162,7 @@
+ 
+ **Core Algorithm - EXPRESS THE PHILOSOPHY**:
+ 
+-**CRITICAL**: The algorithmic philosophy should dictate what to build.
++The algorithmic philosophy should dictate what to build.
+ 
+ To express the philosophy through code, avoid thinking "which pattern should I use?" and instead think "how to express this philosophy through code?"
+ 
+@@ -200,7 +200,7 @@
+ 
+ ### CRAFTSMANSHIP REQUIREMENTS
+ 
+-**CRITICAL**: To achieve mastery, create algorithms that feel like they emerged through countless iterations by a master generative artist. Tune every parameter carefully. Ensure every pattern emerges with purpose. This is NOT random noise - this is CONTROLLED CHAOS refined through deep expertise.
++Aim for an algorithm that looks expertly tuned: every parameter chosen on purpose, every pattern emerging for a reason, variation that stays within deliberate bounds.
+ 
+ - **Balance**: Complexity without visual noise, order without rigidity
+ - **Color Harmony**: Thoughtful palettes, not random RGB values
+@@ -224,7 +224,7 @@
+ 
+ To allow exploration of the generative art, create a single, self-contained HTML artifact. Ensure this artifact works immediately in claude.ai or any browser - no setup required. Embed everything inline.
+ 
+-### CRITICAL: WHAT'S FIXED VS VARIABLE
++### What's fixed vs. variable
+ 
+ The `templates/viewer.html` file is the foundation. It contains the exact structure and styling needed.
+ 
+@@ -299,7 +299,7 @@
+ </html>
+ ```
+ 
+-**CRITICAL**: This is a single artifact. No external files, no imports (except p5.js CDN). Everything inline.
++This is a single artifact, so it must run on its own: no external files, no imports (except the p5.js CDN), everything inline.
+ 
+ **4. Implementation Details - BUILD THE SIDEBAR**
+ 
+--- a/~/.claude/skills/synced/<org>/web-artifacts-builder/SKILL.md
++++ b/~/.claude/skills/synced/<org>/web-artifacts-builder/SKILL.md
+@@ -17,7 +17,7 @@
+ 
+ ## Design & Style Guidelines
+ 
+-VERY IMPORTANT: To avoid what is often referred to as "AI slop", avoid using excessive centered layouts, purple gradients, uniform rounded corners, and Inter font.
++To avoid a generic look, don't use excessive centered layouts, purple gradients, uniform rounded corners, or the Inter font. If the first result still falls back on a default style, name that style here too.
+ 
+ ## Quick Start
+ 
+--- a/~/.claude/skills/session-start-hook/SKILL.md
++++ b/~/.claude/skills/session-start-hook/SKILL.md
+@@ -153,17 +153,17 @@
+ CLAUDE_CODE_REMOTE=true ./.claude/hooks/session-start.sh
+ ```
+ 
+-IMPORTANT: Verify dependencies are installed and script completes successfully.
++Verify dependencies are installed and script completes successfully.
+ 
+ Run it a second time and verify that it skips every install. Then, for each check, change the content of one of its hashed files, verify that its install runs again, and restore the file.
+ 
+ ### 6. Validate Linter
+ 
+-IMPORTANT: Figure out what the right command is to run the linters and run it for an example file. No need to lint the whole project. If there are any issues, update the startup script accordingly and re-test.
++Figure out what the right command is to run the linters and run it for an example file. No need to lint the whole project. If there are any issues, update the startup script accordingly and re-test.
+ 
+ ### 7. Validate Test
+ 
+-IMPORTANT: Figure out what the right command is to run the tests and run it for one test. No need to run the whole test suite. If there are any issues, update the startup script accordingly and re-test.
++Figure out what the right command is to run the tests and run it for one test. No need to run the whole test suite. If there are any issues, update the startup script accordingly and re-test.
+ 
+ ### 8. Commit and push
+ 
